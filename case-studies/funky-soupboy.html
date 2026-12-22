@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#111114">
-<meta name="description" content="FunkySoupBoy — an AI-powered event discovery experiment by Aryan Mannan.">
-<title>FunkySoupBoy — find your vibe | Aryan Mannan</title>
+<meta name="description" content="FunkySoupBoy is an event discovery experiment by Aryan Mannan.">
+<title>FunkySoupBoy | find your vibe | Aryan Mannan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/portfolio.css">
@@ -19,24 +19,24 @@
 <p class="funky-wordmark">🥣 FUNKYSOUPBOY</p>
 <h1>find your <em>vibe.</em></h1>
 <p class="funky-subtitle">discover events that match your mood.</p>
-<p class="case-summary">an event finder built around how people actually make plans: start with a mood, a genre or a vague idea — then get a short, relevant list of things happening around you.</p>
-<div class="funky-meta"><span>MY ROLE · PRODUCT CONCEPT & BUILD</span><span>UI · LOVABLE</span><span>API · FASTAPI / REPLIT</span><span>AI · LLM-ASSISTED RANKING</span></div>
-<a class="button button-light" href="https://lnkd.in/p/gkkbr6HX" target="_blank" rel="noreferrer">see the original build post <span>↗</span></a>
+<p class="case-summary">i wanted event discovery to feel a little more like asking a friend for a recommendation. describe your mood, your music taste or just the kind of evening you have in mind, and get a short list of things happening around you.</p>
+<div class="funky-meta"><span>my role · product concept & build</span><span>ui · Lovable</span><span>api · FastAPI / Replit</span><span>ai · LLM ranking</span></div>
+<div class="funky-actions"><a class="button button-light" href="https://lovable.dev/projects/f86eb664-a01b-469b-a822-b103d351501b" target="_blank" rel="noreferrer">open the project in Lovable <span>↗</span></a><a class="text-link" href="https://lnkd.in/p/gkkbr6HX" target="_blank" rel="noreferrer">see the original post ↗</a></div>
 </div></section>
 <section class="section-shell funky-story">
-<div class="story-intro"><p class="eyebrow">01 / the starting point</p><div><h2>people don't always search by category. <em>they search by mood.</em></h2><p>“date night”, “techno”, “rooftop”, “jazz” — the idea was to let someone describe the kind of evening they wanted, without first knowing which event platform or filter to use.</p></div></div>
+<div class="story-intro"><p class="eyebrow">01 / the starting point</p><div><h2>people don't always know what to search for. <em>they know what they're in the mood for.</em></h2><p>“date night”, “techno”, “rooftop”, “jazz”. the idea was to make that the starting point, instead of asking people to figure out categories and filters first.</p></div></div>
 <div class="screenshot-grid">
-<figure><img src="../assets/images/funky-home.webp" alt="FunkySoupBoy home screen with Find your vibe headline, a prompt field and mood shortcuts"><figcaption>01 — the home screen starts with a vibe, not a filter menu.</figcaption></figure>
-<figure><img src="../assets/images/funky-results.webp" alt="FunkySoupBoy results for date night in Delhi, with event recommendations and ticket links"><figcaption>02 — a natural-language search returns event cards with context and ticket links.</figcaption></figure>
-<figure><img src="../assets/images/funky-flow.webp" alt="FunkySoupBoy architecture flow from user prompt through FastAPI, curated CSV dataset and LLM ranking to three event results"><figcaption>03 — the retrieval and ranking flow behind the experience.</figcaption></figure>
+<figure><img src="../assets/images/funky-home.webp" alt="FunkySoupBoy home screen with Find your vibe headline, a prompt field and mood shortcuts"><figcaption>01. the home screen starts with a vibe, not a filter menu.</figcaption></figure>
+<figure><img src="../assets/images/funky-results.webp" alt="FunkySoupBoy results for date night in Delhi, with event recommendations and ticket links"><figcaption>02. a plain language search returns event cards with context and ticket links.</figcaption></figure>
+<figure><img src="../assets/images/funky-flow.webp" alt="FunkySoupBoy architecture flow from user prompt through FastAPI, curated CSV dataset and LLM ranking to three event results"><figcaption>03. the retrieval and ranking flow behind the experience.</figcaption></figure>
 </div>
-<div class="story-intro story-gap"><p class="eyebrow">02 / the experience</p><div><h2>one prompt in. <em>three good options out.</em></h2><p>the interface offers a few starting points, but the search box stays open-ended. someone can tap “techno” or type something more specific, like “date night in delhi”. the result is deliberately small: three suggestions to scan, compare and act on.</p></div></div>
+<div class="story-intro story-gap"><p class="eyebrow">02 / the experience</p><div><h2>one prompt in. <em>three good options out.</em></h2><p>you can tap a mood shortcut or type something specific, like “date night in delhi”. the prototype then shows up to three suggestions, with enough context to decide whether you want to know more.</p></div></div>
 <div class="feature-list">
-<article><span>01</span><div><h3>start with a feeling</h3><p>prompt-led discovery with lightweight mood shortcuts for people who know the vibe, not the event name.</p></div></article>
-<article><span>02</span><div><h3>show why it fits</h3><p>the LLM returns event names with a short explanation of why each one suits the query, alongside the event's location and date.</p></div></article>
-<article><span>03</span><div><h3>make the next step obvious</h3><p>the backend maps recommendations back to the source dataset so the UI can show the original event details and ticket link.</p></div></article>
+<article><span>01</span><div><h3>start with a feeling</h3><p>a search box and a few mood shortcuts for people who know the vibe, but not the event name.</p></div></article>
+<article><span>02</span><div><h3>show why it fits</h3><p>the LLM returns event names with a short explanation of why each one might suit the query, alongside the location and date.</p></div></article>
+<article><span>03</span><div><h3>make the next step obvious</h3><p>the backend matches each recommendation back to the original event data, so the page can show the details and a direct ticket link.</p></div></article>
 </div>
-<div class="story-intro story-gap"><p class="eyebrow">03 / under the hood</p><div><h2>a small, understandable <em>retrieval loop.</em></h2><p>rather than asking the model to invent event listings, the prototype first loads a curated CSV. the LLM helps interpret intent and rank what is already in the dataset; the backend then restores the structured details and ticket destinations.</p></div></div>
+<div class="story-intro story-gap"><p class="eyebrow">03 / under the hood</p><div><h2>a simple flow, with the facts kept <em>in the right place.</em></h2><p>the prototype doesn't ask the model to make up events. the backend loads a curated CSV, sends the search and event data to the LLM for ranking, then matches the suggestions back to the original rows. dates, event details and ticket links come from that source data.</p></div></div>
 <div class="architecture-visual">
 <div><span>01</span><b>user prompt</b><small>“techno in bangalore”</small></div><i>↓</i>
 <div><span>02</span><b>lovable frontend</b><small>collects query and displays results</small></div><i>↓</i>
@@ -50,8 +50,8 @@
 <h2>AI is useful when it makes the product <em>easier to use.</em></h2>
 <p>the interesting part wasn't adding a chatbot to an event directory. it was reducing the work between “i feel like going out” and “here are a few options worth opening”. keeping the event data grounded also meant the model could help with relevance without owning facts like dates, venues or ticket URLs.</p>
 </div>
-<p class="case-disclaimer">this page documents the prototype shown in the screenshots. event cards and dates in the captured UI are sample content from the demo, not a live events feed. the original project name and architecture are retained; the live demo URL could not be verified, so the original build post is linked above.</p>
-<div class="bottom-links"><a href="https://lnkd.in/p/gkkbr6HX" target="_blank" rel="noreferrer">original build post ↗</a><a href="mailto:aryan.mannan@gmail.com?subject=FunkySoupBoy">ask me about the build ↗</a><a href="../index.html#work">back to selected work ↑</a></div>
+<p class="case-disclaimer">this page documents the prototype shown in the screenshots. the event cards and dates are sample content from the demo, not a live events feed. the Lovable link opens the project workspace and may require project access.</p>
+<div class="bottom-links"><a href="https://lovable.dev/projects/f86eb664-a01b-469b-a822-b103d351501b" target="_blank" rel="noreferrer">open the Lovable project ↗</a><a href="https://lnkd.in/p/gkkbr6HX" target="_blank" rel="noreferrer">original build post ↗</a><a href="mailto:aryan.mannan@gmail.com?subject=FunkySoupBoy">ask me about the build :)</a><a href="../index.html#work">back to selected work ↑</a></div>
 </section>
 </main>
 <footer class="footer"><span>© 2026 aryan mannan</span><a href="../index.html#work">back to selected work ↑</a></footer>
