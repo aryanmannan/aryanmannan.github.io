@@ -140,3 +140,41 @@ body{background:var(--bg);color:var(--text)}
 .hero-lede{line-height:1.58;max-width:550px}
 @media(max-width:760px){.toolkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:460px){.toolkit-grid{grid-template-columns:1fr}.hero-lede{font-size:15px;margin-top:22px}}
+
+
+/* section heading alignment: one clear reading edge for experience and toolkit */
+.experience .section-head,
+.toolkit .section-head{
+  display:flex;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:12px;
+  margin-bottom:42px;
+}
+.experience .section-head .eyebrow,
+.toolkit .section-head .eyebrow{
+  margin:0;
+}
+.experience .section-head>div,
+.toolkit .section-head>div{
+  width:100%;
+  max-width:720px;
+  margin:0;
+  text-align:left;
+}
+.experience .section-head h2,
+.toolkit .section-head h2{
+  text-align:left;
+  max-width:100%;
+}
+.experience .section-head .section-note{
+  max-width:470px;
+  margin:14px 0 0;
+  text-align:left;
+}
+@media(max-width:760px){
+  .experience .section-head,
+  .toolkit .section-head{gap:10px;margin-bottom:32px}
+  .experience .section-head h2,
+  .toolkit .section-head h2{font-size:clamp(42px,10vw,60px)}
+}
