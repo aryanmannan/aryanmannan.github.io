@@ -130,3 +130,13 @@ body{background:var(--bg);color:var(--text)}
  .insight-thumb-rapido{min-height:160px;padding:0}
  .insight-thumb-rapido img{position:absolute;inset:0;width:100%;height:100%;max-height:none;object-fit:cover;object-position:72% center}
 }
+
+
+/* toolkit refinements: a compact, scannable skill map */
+.toolkit-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border:0}
+.toolkit-grid>div,.toolkit-grid>div:not(:first-child),.toolkit-grid>div:nth-child(2),.toolkit-grid>div:nth-child(3),.toolkit-grid>div:nth-child(4){padding:20px;border:1px solid var(--line)!important;border-radius:12px;background:#17171d}
+.toolkit-grid>div:last-child{border:1px solid var(--line)!important}
+.toolkit-grid p{line-height:1.75}
+.hero-lede{line-height:1.58;max-width:550px}
+@media(max-width:760px){.toolkit-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:460px){.toolkit-grid{grid-template-columns:1fr}.hero-lede{font-size:15px;margin-top:22px}}
