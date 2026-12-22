@@ -880,9 +880,6 @@ a {
   }
 }
 @media(max-width:430px) {
-  .wordmark {
-    font-size: 18px;
-  }
   .hero-meta {
     font-size: 8px;
   }
