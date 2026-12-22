@@ -178,3 +178,42 @@ body{background:var(--bg);color:var(--text)}
   .experience .section-head h2,
   .toolkit .section-head h2{font-size:clamp(42px,10vw,60px)}
 }
+
+/* Explicit stacked headings: label, title and note share one left reading edge. */
+.section-head.section-head-stacked{
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  justify-content:flex-start !important;
+  gap:12px !important;
+  width:100%;
+  margin-bottom:42px !important;
+}
+.section-head.section-head-stacked>.eyebrow{
+  display:block;
+  width:100%;
+  margin:0 !important;
+  text-align:left !important;
+}
+.section-head.section-head-stacked>div{
+  display:block;
+  width:100% !important;
+  max-width:720px !important;
+  margin:0 !important;
+  padding:0 !important;
+  text-align:left !important;
+}
+.section-head.section-head-stacked h2{
+  width:100%;
+  margin:0 !important;
+  text-align:left !important;
+}
+.section-head.section-head-stacked .section-note{
+  max-width:470px !important;
+  margin:14px 0 0 !important;
+  text-align:left !important;
+}
+@media(max-width:760px){
+  .section-head.section-head-stacked{gap:10px !important;margin-bottom:32px !important}
+  .section-head.section-head-stacked h2{font-size:clamp(42px,10vw,60px) !important}
+}
