@@ -1298,7 +1298,7 @@ body {
 .topbar-profile-name {
   display: inline-block;
   color: #eeeaf4;
-  font: 10px var(--mono);
+  font: 11px var(--mono);
   letter-spacing: .09em;
   text-transform: uppercase;
   white-space: nowrap;
