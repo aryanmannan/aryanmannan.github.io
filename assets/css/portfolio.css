@@ -347,3 +347,70 @@ body{background:var(--bg);color:var(--text)}
   .topbar-profile span{display:none}
   .topbar-profile img{width:33px;height:33px;flex-basis:33px}
 }
+
+
+/* hard-sized avatar mark: use a background crop so global img rules cannot enlarge it */
+.topbar-actions{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:flex-end !important;
+  gap:20px !important;
+  min-width:0;
+  flex:0 0 auto;
+}
+.topbar-profile{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:flex-end !important;
+  gap:9px !important;
+  min-width:0;
+  flex:0 0 auto;
+  line-height:1;
+}
+.topbar-profile-avatar{
+  display:block !important;
+  position:relative;
+  width:38px !important;
+  height:38px !important;
+  min-width:38px !important;
+  min-height:38px !important;
+  max-width:38px !important;
+  max-height:38px !important;
+  flex:0 0 38px !important;
+  aspect-ratio:1 / 1;
+  overflow:hidden;
+  border-radius:50%;
+  background-image:url("../images/aryan-avatar.webp");
+  background-size:cover;
+  background-position:center 34%;
+  background-repeat:no-repeat;
+  border:1px solid rgba(185,164,250,.82);
+  box-shadow:0 0 0 3px rgba(185,164,250,.09);
+}
+.topbar-profile-name{
+  display:inline-block !important;
+  width:auto !important;
+  height:auto !important;
+  color:#eeeaf4;
+  font:10px var(--mono);
+  line-height:1.2;
+  letter-spacing:.105em;
+  text-transform:uppercase;
+  white-space:nowrap;
+}
+.topbar-profile:hover .topbar-profile-avatar{
+  border-color:var(--lime);
+  box-shadow:0 0 0 4px rgba(217,244,106,.12);
+}
+.topbar-profile:hover .topbar-profile-name{color:var(--lime)}
+@media(max-width:800px){
+  .topbar-actions{gap:12px !important}
+  .topbar-profile{gap:0 !important}
+  .topbar-profile-name{display:none !important}
+  .topbar-profile-avatar{
+    width:33px !important;height:33px !important;
+    min-width:33px !important;min-height:33px !important;
+    max-width:33px !important;max-height:33px !important;
+    flex-basis:33px !important;
+  }
+}
