@@ -1374,14 +1374,11 @@ body {
   max-height: 40px;
   flex: 0 0 40px;
   aspect-ratio: 1 / 1;
-  overflow: hidden;
+  object-fit: cover;
+  object-position: center;
   border: 1px solid rgba(185, 164, 250, .82);
   border-radius: 50%;
-  background-color: #f7f2e8;
-  background-image: url("../images/aryan-avatar.webp");
-  background-position: center;
-  background-repeat: no-repeat;
-  background-size: cover;
+  background: #f7f2e8;
   box-shadow: 0 0 0 3px rgba(185, 164, 250, .09);
   transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
 }
