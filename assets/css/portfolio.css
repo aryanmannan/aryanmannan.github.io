@@ -50,17 +50,6 @@ a {
   backdrop-filter: blur(18px);
   z-index: 10;
 }
-.wordmark {
-  font-weight: 800;
-  font-size: 21px;
-  letter-spacing: -1px;
-}
-.wordmark span {
-  font: 10px var(--mono);
-  color: var(--acid);
-  vertical-align: top;
-  margin-left: 3px;
-}
 .topbar nav {
   display: flex;
   gap: 34px;
@@ -914,12 +903,6 @@ a {
   .wordmark {
     font-size: 18px;
   }
-  .topbar nav {
-    gap: 10px;
-  }
-  .topbar nav a {
-    font-size: 8px;
-  }
   .hero-meta {
     font-size: 8px;
   }
@@ -1304,78 +1287,31 @@ body {
    02. Navigation and personal signature
    ========================================================================== */
 .topbar {
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
-  justify-content: space-between;
   gap: 24px;
-}
-.wordmark {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 auto;
-  font-size: 24px;
-  line-height: 1;
-}
-.wordmark .brand-mark {
-  display: block;
-  color: var(--lime);
-  font-family: Arial, sans-serif;
-  font-size: 24px;
-  line-height: 1;
-}
-.topbar nav {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 30px;
-  flex: 1 1 auto;
-}
-.topbar nav a,
-.top-cta,
-.topbar-profile-name {
-  color: var(--muted);
-  font: 10px var(--mono);
-  letter-spacing: .09em;
-  text-transform: uppercase;
-}
-.topbar nav a:hover,
-.top-cta:hover,
-.topbar-profile:hover .topbar-profile-name {
-  color: var(--lime);
-}
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  justify-content: flex-end;
-  gap: 20px;
-  flex: 0 0 auto;
-  min-width: 0;
-}
-.top-cta span {
-  margin-left: 8px;
 }
 .topbar-profile {
   display: inline-flex;
   align-items: center;
-  justify-content: flex-end;
-  gap: 9px;
-  flex: 0 0 auto;
+  justify-self: start;
+  gap: 11px;
   min-width: 0;
   line-height: 1;
 }
 .topbar-profile-avatar {
   display: block;
-  width: 40px;
-  height: 40px;
-  min-width: 40px;
-  min-height: 40px;
-  max-width: 40px;
-  max-height: 40px;
-  flex: 0 0 40px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
+  max-width: 44px;
+  max-height: 44px;
+  flex: 0 0 44px;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center;
+  object-position: center 42%;
   border: 1px solid rgba(185, 164, 250, .82);
   border-radius: 50%;
   background: #f7f2e8;
@@ -1384,16 +1320,43 @@ body {
 }
 .topbar-profile-name {
   display: inline-block;
-  width: auto;
-  height: auto;
   color: #eeeaf4;
-  line-height: 1.2;
+  font: 10px var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
   white-space: nowrap;
 }
 .topbar-profile:hover .topbar-profile-avatar {
   border-color: var(--lime);
   box-shadow: 0 0 0 4px rgba(217, 244, 106, .12);
   transform: translateY(-1px);
+}
+.topbar nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  min-width: 0;
+}
+.topbar nav a,
+.top-cta {
+  color: var(--muted);
+  font: 10px var(--mono);
+  letter-spacing: .09em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.topbar nav a:hover,
+.top-cta:hover,
+.topbar-profile:hover .topbar-profile-name {
+  color: var(--lime);
+}
+.top-cta {
+  justify-self: end;
+}
+.top-cta span {
+  margin-left: 8px;
+  color: var(--acid);
 }
 
 /* ==========================================================================
@@ -1764,6 +1727,47 @@ body {
 }
 @media (max-width: 800px) {
   .topbar {
+    height: auto;
+    min-height: 65px;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand cta"
+      "nav nav";
+    gap: 10px 16px;
+    padding: 10px 5vw;
+  }
+  .topbar-profile {
+    grid-area: brand;
+    gap: 8px;
+  }
+  .topbar-profile-avatar {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    min-height: 38px;
+    max-width: 38px;
+    max-height: 38px;
+    flex-basis: 38px;
+  }
+  .topbar-profile-name {
+    font-size: 9px;
+  }
+  .topbar nav {
+    grid-area: nav;
+    justify-self: center;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+  }
+  .topbar nav a {
+    font-size: 8px;
+  }
+  .top-cta {
+    grid-area: cta;
+    display: inline-block;
+    font-size: 9px;
+  }
+
+  .topbar {
     height: 65px;
     gap: 14px;
     padding: 0 5vw;
@@ -1909,29 +1913,8 @@ body {
   }
 }
 @media (max-width: 430px) {
-  .wordmark {
-    font-size: 18px;
-  }
-  .wordmark .brand-mark {
-    font-size: 21px;
-  }
   .topbar {
     padding: 0 4vw;
-  }
-  .topbar nav {
-    gap: 7px;
-  }
-  .topbar nav a {
-    font-size: 7px;
-  }
-  .topbar-profile-avatar {
-    width: 32px;
-    height: 32px;
-    min-width: 32px;
-    min-height: 32px;
-    max-width: 32px;
-    max-height: 32px;
-    flex-basis: 32px;
   }
   .hero-meta {
     font-size: 8px;
